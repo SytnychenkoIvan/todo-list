@@ -1,0 +1,174 @@
+body{
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    /* background: linear-gradient(135deg, #d5d9ee, #b7b0be); */
+
+	padding: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	h1{
+		font-size: 40px;
+	}
+} 
+
+.js-form {
+    /* background: white;
+    padding: 10px;
+    border-radius: 5px; */
+	display: flex;
+	flex-wrap: nowrap;
+	width: 100%;
+	gap: 20px;
+	max-width: 600px;
+	margin-bottom: 20px;
+}
+.js-input {
+	width: 100%;
+}
+.js-btn {
+}
+.js-todos {
+	font-size: 30px;
+	div{
+		display: flex;
+		justify-content: space-between;
+		gap: 10px;
+		margin-bottom: 25px;
+
+	}
+	button{
+		transition: all 0.3s ease 0s;
+		border-radius: 5px; 
+		@media (any-hover: hover){
+			&:hover{			
+				background-color: #6e6c6c;
+			}
+		}
+	}
+}
+
+
+/* Сброс */
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+/* Фон и базовые стили */
+/* body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    color: #333;
+} */
+
+/* Заголовок */
+/* h1 {
+    color: white;
+    margin-bottom: 25px;
+    font-size: 32px;
+    letter-spacing: 1px;
+} */
+
+/* Форма */
+/* .js-form {
+    display: flex;
+    gap: 10px;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    margin-bottom: 25px;
+} */
+
+/* Поле ввода */
+/* .js-input {
+    border: none;
+    outline: none;
+    padding: 10px 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    width: 220px;
+    background: #f3f3f3;
+    transition: 0.2s;
+} */
+
+/* .js-input:focus {
+    background: #e8e8ff;
+} */
+
+/* Кнопка */
+/* .js-btn {
+    border: none;
+    background: #667eea;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.js-btn:hover {
+    background: #5a6fe0;
+    transform: translateY(-1px);
+} */
+
+/* Контейнер задач */
+/* .js-todos {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+} */
+
+/* Карточка задачи */
+/* .js-todos div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 14px 16px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    animation: fadeIn 0.3s ease;
+} */
+
+/* Текст задачи */
+/* .js-todos div span {
+    flex: 1;
+} */
+
+/* Кнопка "Сделано" */
+/* .js-todos button {
+    border: none;
+    background: #4CAF50;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+} */
+
+/* .js-todos button:hover {
+    background: #43a047;
+} */
+
+/* Анимация появления */
+/* @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} */
